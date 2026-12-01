@@ -22,7 +22,7 @@ Research Interests:
 - Deep Learning
 
 # News:
-- **<span style="color:red">New!</span>** [Jan 2026](#) I am starting my Doctoral Studies in Computer Science at the University of Kentucky this Spring 2026. 
+- **<span style="color:red">New!</span>** [Jan 2026](#) I began my PhD in Computer Science at the University of Kentucky.
 - **<span style="color:red">New!</span>** [Dec 2025](#) Paper accepted for Publication at 20th [International Conference on Semantic Computing (ICSC)](https://www.semanticcomputing.org/) in Laguna Hills, California, USA
 - [July 2024](#) One of my recent works on Conversational AI Systems is available now on [ArXiV](https://arxiv.org/abs/2502.13298)
 - [July 2024](#) I moved to Lexington, Kentucky, United States.
