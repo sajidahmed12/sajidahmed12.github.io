@@ -14,19 +14,6 @@ My research interests lie broadly in Machine Learning (ML) and Artificial Intell
 
 My CV is available [here](/files/Md_Sajid_Ahmed_CV.pdf).
 
-# Featured publication
-
-<div class="pub-card">
-  <div class="pub-card__venue">ICLR 2027</div>
-  <div class="pub-card__body">
-    <div class="pub-card__title">STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples</div>
-    <div class="pub-card__authors"><strong>Md Sajid Ahmed</strong>, Chenjia Li, Jiaqi Wang, Ruiquan Huang</div>
-    <div class="pub-card__meta">The Fifteenth International Conference on Learning Representations (ICLR), 2027</div>
-  </div>
-</div>
-
-See all on the [publications page](/publications/).
-
 # News
 
 <div class="news-list" markdown="1">
