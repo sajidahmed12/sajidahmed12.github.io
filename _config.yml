@@ -15,10 +15,10 @@ locale                   : "en-US"
 title                    : "Md Sajid Ahmed"
 title_separator          : "-"
 name                     : &name "Md Sajid Ahmed"
-description              : &description "personal description"
+description              : &description "Personal website of Md Sajid Ahmed, Computer Science PhD student at the University of Kentucky working on LLMs and diffusion language models."
 url                      : https://sajidahmed12.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "sajidahmed12/sajidahmed12.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -87,7 +87,7 @@ analytics:
 author:
   name             : "Md Sajid Ahmed"
   avatar           : "IMG_6122.jpg"
-  bio              : "Graduate Research Assistant at University of Kentucky"
+  bio              : "CS PhD Student at the University of Kentucky"
   location         : "Lexington, KY, United States"
   employer         : 
   pubmed           :

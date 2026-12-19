@@ -1,0 +1,141 @@
+/* ==========================================================================
+   Custom styles: clean academic look (inspired by yanndubs.github.io)
+   ========================================================================== */
+
+/* Links: accent color, no underline until hover */
+.page__content a,
+.archive a,
+.author__urls a {
+  text-decoration: none;
+}
+.page__content a:hover,
+.archive a:hover {
+  text-decoration: underline;
+}
+
+/* Body text */
+.page__content p {
+  text-align: justify;
+}
+.page__content li {
+  margin: 0.45em 0;
+}
+.page__content h1 {
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  font-size: $type-size-3;
+  border-bottom: 1px solid $border-color;
+  padding-bottom: 0.3em;
+}
+
+/* Featured publication card */
+.pub-card {
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+  padding: 1em 1.2em;
+  margin: 0.5em 0 1em;
+  border: 1px solid $border-color;
+  border-left: 4px solid $link-color;
+  border-radius: 6px;
+  background: #fafbfd;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  }
+}
+.pub-card__venue {
+  flex: 0 0 auto;
+  padding: 0.25em 0.6em;
+  border-radius: 4px;
+  background: $link-color;
+  color: #fff;
+  font-size: $type-size-6;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.pub-card__title {
+  font-weight: bold;
+  color: $darker-gray;
+  line-height: 1.35;
+}
+.pub-card__authors {
+  margin-top: 0.3em;
+  font-size: $type-size-6;
+}
+.pub-card__meta {
+  margin-top: 0.15em;
+  font-size: $type-size-6;
+  font-style: italic;
+  color: $gray;
+}
+@media (max-width: $small) {
+  .pub-card { flex-direction: column; }
+}
+
+/* News list: date column + text */
+.news-list ul {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+.news-list li {
+  position: relative;
+  padding-left: 8.5em;
+  margin: 0.55em 0;
+  text-align: left;
+  font-size: $type-size-5 * 0.95;
+}
+.news-date {
+  position: absolute;
+  left: 0;
+  color: $gray;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.badge-new {
+  display: inline-block;
+  margin-right: 0.35em;
+  padding: 0 0.45em;
+  border-radius: 3px;
+  background: #c8102e;
+  color: #fff;
+  font-size: $type-size-7;
+  font-weight: bold;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+@media (max-width: $small) {
+  .news-list li { padding-left: 0; }
+  .news-date { position: static; display: block; }
+}
+
+/* CV page: date column for Education / Work Experience */
+.cv-list > ul {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+.cv-list > ul > li {
+  position: relative;
+  padding-left: 8.5em;
+  margin: 0.9em 0;
+  text-align: left;
+}
+.cv-list li li {
+  margin: 0.25em 0;
+  font-size: $type-size-5 * 0.92;
+}
+.cv-date {
+  position: absolute;
+  left: 0;
+  color: $gray;
+  font-weight: bold;
+  white-space: nowrap;
+}
+@media (max-width: $small) {
+  .cv-list > ul > li { padding-left: 0; }
+  .cv-date { position: static; display: block; }
+}
