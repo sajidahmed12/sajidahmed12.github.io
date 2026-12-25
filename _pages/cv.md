@@ -63,7 +63,7 @@ Skills
 
 Publications
 ======
-1. **Md Sajid Ahmed**, Chenjia Li, Jiaqi Wang, Ruiquan Huang. *STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples.* ICLR 2027.
+1. **Md Sajid Ahmed**, Chenjia Li, Jiaqi Wang, Ruiquan Huang. *STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples.* ICLR 2027. [[arXiv]](https://arxiv.org/abs/2612.32024) [[Project Page]](/STAGE/)
 2. Moghis Fereidouni, **Md Sajid Ahmed**, Adib Mosharrof, A.B. Siddique. *Improving Multi-turn Task Completion in Task-Oriented Dialog Systems via Prompt Chaining and Fine-Grained Feedback.* ICSC 2026. [[PDF]](https://arxiv.org/abs/2502.13298)
 3. **Md Sajid Ahmed**, Tanvir Tazul Islam\*, Md Hassanuzzaman, Syed Athar Bin Amir, Tanzilur Rahman. *Blood Glucose Level Regression for Smartphone PPG Signals Using Machine Learning.* Applied Sciences (MDPI), 2021. [[PDF]](https://www.mdpi.com/2076-3417/11/2/618)
 4. Mahbuba Tasmin, Taoseef Ishtiak, et al., **Md Sajid Ahmed**, et al. *A Comparative Study of Classifiers on Human Activity Recognition by Different Feature Engineering Techniques.* IEEE IS 2020. [[PDF]](https://ieeexplore.ieee.org/document/9199934)
