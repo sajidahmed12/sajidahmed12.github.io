@@ -9,7 +9,7 @@ You can also find my publications from my [Google Scholar](https://scholar.googl
 
 **Selected Publications**
 
-[1]. **Md Sajid Ahmed**, Chenjia Li, Jiaqi Wang, and Ruiquan Huang. 2027. STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples. The Fifteenth International Conference on Learning Representations (ICLR 2027). [[arXiv]](https://arxiv.org/abs/2612.32024) [[Project Page]](/STAGE/)
+[1]. **Md Sajid Ahmed**, Chenjia Li, Jiaqi Wang, and Ruiquan Huang. 2027. STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples. ICLR 2027. [[arXiv]](https://arxiv.org/abs/2612.32024) [[Project Page]](/STAGE/)
 
 [2]. Moghis Fereidouni, **Md Sajid Ahmed**, Adib Mosharrof, and A.B. Siddique. 2025. Improving Multi‑turn Task Completion in Task-Oriented Dialog Systems via Prompt Chaining and Fine‑Grained Feedback, 20th International Conference on Semantic Computing (ICSC). [[PDF]](https://arxiv.org/abs/2502.13298)
 

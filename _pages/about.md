@@ -18,7 +18,7 @@ My CV is available [here](/files/Md_Sajid_Ahmed_CV.pdf).
 
 <div class="news-list" markdown="1">
 
-- <span class="news-date">Dec 2026</span> <span class="badge-new">New</span> Our paper **STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples** was accepted at the 15th International Conference on Learning Representations ([ICLR 2027](https://iclr.cc/))! [[arXiv]](https://arxiv.org/abs/2612.32024) [[Project Page]](/STAGE/)
+- <span class="news-date">Dec 2026</span> <span class="badge-new">New</span> Our paper **STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples** was accepted at [ICLR 2027](https://iclr.cc/)! [[arXiv]](https://arxiv.org/abs/2612.32024) [[Project Page]](/STAGE/)
 - <span class="news-date">Jan 2026</span> I began my PhD in Computer Science at the University of Kentucky.
 - <span class="news-date">Dec 2025</span> Paper accepted for Publication at 20th [International Conference on Semantic Computing (ICSC)](https://www.semanticcomputing.org/) in Laguna Hills, California, USA
 - <span class="news-date">February 2025</span> One of my recent works on Conversational AI Systems is available now on [ArXiV](https://arxiv.org/abs/2502.13298)
